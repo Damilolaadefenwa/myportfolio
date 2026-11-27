@@ -47,7 +47,7 @@ const personalInfo = {
   github: "https://github.com/damilolaadefenwa",
   linkedin: "https://www.linkedin.com/in/damilolamercy17",
   about1: "Hi! I am Damilola, a fullstack web developer and UI/UX designer currently completing my Software Development degree. I bring a unique perspective to tech, backed by a successful decade-long career as a Technical Fashion Designer and experience as a Data Entry Specialist. My background taught me that great design relies on precision, structure, and a deep understanding of the end-user.",
-  about2: "Today, I combine my established passion for design and functional solutions with technical programming skills in C#, Python, and HTML5/CSS3. My goal is to bridge the gap between form and function, and building digital experiences that are robust under the hood and truly delightful to use.",
+  about2: "Today, I combine my established passion for design and functional solutions with technical programming skills in MERN-Stack, python, and C#. My goal is to bridge the gap between form and function, and building digital experiences that are robust under the hood and truly delightful to use.",
   about3: "I am currently open to new opportunities. Feel free to explore my recent work below, and let's connect on how my unique blend of design experience and technical skills can bring value to your team.",
   // FIX: Using the root-relative path variable for public assets
   profileImageUrl: profileImage,
