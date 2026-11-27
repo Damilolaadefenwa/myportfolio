@@ -58,6 +58,12 @@ export const education: Education[] = [
     },
     {
         school: "Brigham Young University, Idaho",
+        degree: "Certificate in web development",
+        year: "Nov 2026",
+        details: ["Coursework: MERN FULLSTACK", "Backend development", "Frontend development", "Web Service"]
+    },
+    {
+        school: "Brigham Young University, Idaho",
         degree: "Certificate in Web and Computer Programming",
         year: "Aug 2025",
         details: ["Coursework: Programming with Classes, UI/UX Principles, Web Fundamentals, Dynamic Web Dev"]

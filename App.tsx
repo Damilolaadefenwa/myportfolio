@@ -29,6 +29,9 @@ const pythonImage = `${PUBLIC_BASE_PATH}/python_image.png`;
 const cSharpNetImage = `${PUBLIC_BASE_PATH}/c-sharp-net_image.png`;
 const assignTrackerImage = `${PUBLIC_BASE_PATH}/assignmenttrackers.webp`;
 const cse340motorImage = `${PUBLIC_BASE_PATH}/cse340motors.webp`;
+const cse341bookImage = `${PUBLIC_BASE_PATH}/cse341webservice.webp`;
+const storeKeepImage = `${PUBLIC_BASE_PATH}/storekeep.webp`;
+
 
 // NOTE: For this fix to work, you MUST move all image files into:
 // <PROJECT_ROOT>/public/assets/
@@ -43,7 +46,7 @@ const personalInfo = {
   email: "damilola.mercy@outlook.com",
   github: "https://github.com/damilolaadefenwa",
   linkedin: "https://www.linkedin.com/in/damilolamercy17",
-  about1: "Hi! I am Damilola, a web developer and UI/UX designer currently completing my Software Development degree. I bring a unique perspective to tech, backed by a successful decade-long career as a Technical Fashion Designer and experience as a Data Entry Specialist. My background taught me that great design relies on precision, structure, and a deep understanding of the end-user.",
+  about1: "Hi! I am Damilola, a fullstack web developer and UI/UX designer currently completing my Software Development degree. I bring a unique perspective to tech, backed by a successful decade-long career as a Technical Fashion Designer and experience as a Data Entry Specialist. My background taught me that great design relies on precision, structure, and a deep understanding of the end-user.",
   about2: "Today, I combine my established passion for design and functional solutions with technical programming skills in C#, Python, and HTML5/CSS3. My goal is to bridge the gap between form and function, and building digital experiences that are robust under the hood and truly delightful to use.",
   about3: "I am currently open to new opportunities. Feel free to explore my recent work below, and let's connect on how my unique blend of design experience and technical skills can bring value to your team.",
   // FIX: Using the root-relative path variable for public assets
@@ -54,12 +57,13 @@ const personalInfo = {
 const skills = [
   { title: "Programming & Web", skills: ["HTML5/CSS3", "JavaScript(Vanilla)", "API's Integration", "React/Next.js", "TypeScript", "Tailwind CSS", "Python", "PHP", "Sass/Scss", "C#", "SQL","Node.js/Express.js","WordPress", "Shopify"] },
   { title: "UI/UX Design", skills: ["Figma", "Adobe XD", "Adobe Illustration", "Wireframing", "Prototyping", "User Research", "Visual Design", "Photoshop"] },
-  { title: "Tools & Data", skills: ["Git/GitHub", "VScode", "MySQL", "MSSQL", "PostgreSql", "Docker", "Trello/Asana", "Google Sheets", "Microsoft Office"] }
+  { title: "Tools & Data", skills: ["Git/GitHub", "VScode", "MySQL", "MSSQL", "PostgreSql", "Docker", "Trello/Asana", "Google Sheets", "Microsoft Office", "MongoDB"] }
 ];
 
 // --- EDUCATION (Updated from user's data.ts) ---
 const education = [
   { school: "Brigham-Young University, Idaho", degree: "Bachelor of Applied Science in Software Development", year: "Exp. 2027", details: ["Major in Software Development", "Focus on Full-Stack Engineering"] },
+  { school: "Brigham-Young University, Idaho", degree: "Certificate in web development(FullStack)", year: "Nov 2026", details: ["MERN FULLSTACK", "Backend development", "Frontend development", "Web Service"] },
   { school: "Brigham Young University, Idaho", degree: "Certificate in Web and Computer Programming", year: "Aug 2025", details: ["Coursework: Programming with Classes, UI/UX Principles, Web Fundamentals, Dynamic Web Dev"] },
   { school: "Alison Online Advanced Learning Institute", degree: "CPD-UK Accredited Certificate in User Interface Design", year: "July 2025", details: ["Modules: User Research, Information Architecture, Prototyping, Design Systems"] }
 ];
@@ -80,10 +84,32 @@ interface Project {
 // --- PROJECTS (Updated with public asset paths) ---
 const projects: Project[] = [
   {
+    id: "cse341-books",
+    title: "Book Service REST API",
+    description: "A full CRUD RESTful API built to manage a catalog of books and authors.Engineered with Node.js, Express, and MongoDB using Mongoose for strict schema validation, and documented with OpenAPI and Swagger UI for interactive endpoint testing in both local and deployed environments.",
+    tags: ["Node.js", "Express.js", "MongoDB","Mongoose", "OpenAPI", "Swagger UI", "REST API", "Render"],
+    link: "/projects/cse341-books",
+    demo: "https://cse341-books-be4s.onrender.com/api-docs/",
+    github: "https://github.com/Damilolaadefenwa/cse341-books",
+    // FIX: Using the public path variable
+    imageUrl: cse341bookImage,
+  },
+   {
+    id: 'storekeep-wdd330',
+    title: "StoreKeep",
+    description: "A decoupled Multiple Page Application (MPA) designed as easy to use dashboard for managing Shopify store datasets. Built with pure vanilla JavaScript, this project utilizes Client-Side Rendering (CSR) to fetch and render raw transactional data provided by an external Node.js proxy backend service.",
+    tags: ["Node.js", "Express.js", "Native-Nested CSS", "Vanilla-JavaScript", "Proxy-Backend","Open-Weather API", "Shopify-Admin API"],
+    link: "/projects/storekeep-wdd330",
+    demo: "https://damilolaadefenwa.github.io/storeKeepwdd330/",
+    github: "https://github.com/Damilolaadefenwa/storeKeepwdd330",
+    // FIX: Using the public path variable
+    imageUrl: storeKeepImage,
+  },
+  {
     id: 'cse340-motors',
     title: "CSE340 Motors",
     description: "A backend-driven automobile inventory application built with Node.js, Express, and PostgreSQL using an MVC architecture. It showcases my ability to deliver effective inventory solutions while resolving complex data-flow and deployment challenges.",
-    tags: ["Node.js", "Express.js", "CSS", "MVC", "Backend", "MVC", "Javascript(Vanilla)"],
+    tags: ["Node.js", "Express.js", "CSS", "MVC", "Javascript"],
     link: "/projects/cse340-motors",
     demo: "https://cse340motors-02vv.onrender.com/",
     github: "https://github.com/Damilolaadefenwa/cse340motors",
